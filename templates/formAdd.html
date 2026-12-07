@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- Formulaire d'ajout (slide 7) -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ajouter une personne</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div id="container">
+        <!-- Formulaire HTML (slide 117) : action = la route qui reçoit les données (slide 121)
+             et method="POST" (slides 122 et 132) -->
+        <form action="/addPerson" method="POST">
+            <!-- Les name sont ceux demandés dans le slide 7 -->
+            <label>Nom:</label>
+            <input type="text" name="nom" required>
+            <br>
+            <label>Prénom:</label>
+            <input type="text" name="prenom" required>
+            <br>
+            <label>Points:</label>
+            <input type="number" name="points" required>
+            <br>
+            <!-- Ajouter envoie le formulaire, Annuler retourne à l'accueil -->
+            <button type="submit" class="btn bleu">Ajouter</button>
+            <a href="/" class="btn bleu">Annuler</a>
+        </form>
+    </div>
+</body>
+</html>

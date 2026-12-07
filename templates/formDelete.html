@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- Formulaire de suppression (slide 8) -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Supprimer une personne</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div id="container">
+        <!-- Formulaire en POST vers /deletePerson (slides 117, 121, 122 et 132) -->
+        <form action="/deletePerson" method="POST">
+            <!-- name="id" comme demandé dans le slide 8 -->
+            <label>ID:</label>
+            <input type="number" name="id" min="1" required>
+            <br>
+            <!-- Supprimer envoie le formulaire, Annuler retourne à l'accueil -->
+            <button type="submit" class="btn bleu">Supprimer</button>
+            <a href="/" class="btn bleu">Annuler</a>
+        </form>
+    </div>
+</body>
+</html>
